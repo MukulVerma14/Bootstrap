@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-image: url("background.jpeg");
+  background-size: cover;
+  background-position: center;
+  position: relative; /* Required for pseudo-element positioning */
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Black with 50% opacity */
+  z-index: -1; /* Ensures the overlay is behind the content */
+}
+  .OuterDiv {
+    width: 120vh;
+    height: 80vh;
+    display: flex;
+    opacity: 0.8;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10%;
+    border: 2px solid black;
+    background-color: rgba(255, 255, 255 , 0.5);
+  }
+  .card-body {
+    height: 20vh;
+    width: 50vh;
+  }
+  .card {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    /*border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);*/
+    background-color: rgba(0, 0, 0, 0.1);
+    margin-left: 150px;
+  }
+  .left {
+    background-color: white;
+    border-radius: 15%;
+  }
+  .btn-social {
+    width: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  .btn-social i {
+    margin-right: 10px;
+  }
+  .divider {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+    color: #6c757d;
+  }
+  .divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+    margin: auto;
+  }
+  .divider::before {
+    margin-right: 10px;
+  }
+  .divider::after {
+    margin-left: 10px;
+  }
+  .form-control {
+    margin-bottom: 15px;
+  }
+  .btn-primary {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+  }
